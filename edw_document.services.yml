@@ -19,4 +19,4 @@ services:
   edw_document.file_url_generator:
     class: 'Drupal\edw_document\Services\FileUrlGenerator'
     decorates: file_url_generator
-    arguments: ['@edw_document.file_url_generator.inner', '@request_stack']
+    arguments: ['@edw_document.file_url_generator.inner', '@request_stack', '@module_handler']
