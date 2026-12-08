@@ -16,3 +16,7 @@ services:
     arguments: [ '@database', '@entity_type.manager', '@language_manager', '@messenger' ]
     tags:
       - { name: drush.command }
+  edw_document.file_url_generator:
+    class: 'Drupal\edw_document\Services\FileUrlGenerator'
+    decorates: file_url_generator
+    arguments: ['@edw_document.file_url_generator.inner', '@request_stack']
